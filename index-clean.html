@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAID MaxiCourse Seattle | Premier Dental Implant Training Program</title>
+  <meta name="description" content="The Premier Dental Implant Training Program in the Pacific Northwest. 300-hour AAID curriculum. Master the art and science of implant dentistry." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#0a5190',
+            'primary-dark': '#083d6e',
+            accent:    '#7b2c6a',
+            'accent-light': '#9b3d88',
+            teal:      '#007297',
+            'teal-dark': '#005a78',
+            dark:      '#222222',
+            muted:     '#54514a',
+          },
+          fontFamily: {
+            sans: ['Gotham', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            heading: ['"ITC Avant Garde Gothic Pro"', 'Gotham', 'ui-sans-serif', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <!-- Typekit fonts matching existing site -->
+  <link rel="stylesheet" href="https://use.typekit.net/cwt1irz.css" />
+  <!-- Custom stylesheet (separate from Tailwind) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-dark antialiased">
+
+<!-- ============================================================
+     STICKY NAVIGATION
+============================================================ -->
+<header id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-primary transition-all duration-300" role="banner">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-20">
+
+      <!-- Logo -->
+      <a href="#hero" aria-label="AAID MaxiCourse Seattle — back to top" class="flex-shrink-0">
+        <img src="https://www.seattlemaxicourse.com/images/logo@2x.png"
+             alt="AAID MaxiCourse Seattle logo"
+             class="h-10 lg:h-12 w-auto"
+             loading="eager" />
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Primary navigation">
+        <a href="#program-overview" class="nav-link text-white text-sm font-medium tracking-wide">Program Overview</a>
+        <a href="#curriculum"       class="nav-link text-white text-sm font-medium tracking-wide">Curriculum</a>
+        <a href="#faculty"          class="nav-link text-white text-sm font-medium tracking-wide">Faculty</a>
+        <a href="#webinar"          class="nav-link text-white text-sm font-medium tracking-wide">Webinar</a>
+        <a href="https://www.seattlemaxicourse.com/register.html"
+           target="_blank" rel="noopener"
+           class="btn-cta bg-accent text-white px-6 py-2.5 rounded-full text-sm font-semibold tracking-wide min-h-[48px] flex items-center"
+           aria-label="Register for the AAID MaxiCourse Seattle">
+          Register
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button id="hamburger-btn"
+              class="lg:hidden text-white p-2 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-drawer">
+        <svg id="hamburger-icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="close-icon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer"
+       class="lg:hidden fixed top-0 right-0 h-full w-full bg-primary-dark z-40 flex flex-col pt-20 pb-8 px-6 overflow-y-auto"
+       role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <nav class="flex flex-col gap-4" aria-label="Mobile navigation links">
+      <a href="#program-overview" class="nav-link text-white text-xl font-medium py-3 border-b border-white/20">Program Overview</a>
+      <a href="#curriculum"       class="nav-link text-white text-xl font-medium py-3 border-b border-white/20">Curriculum</a>
+      <a href="#faculty"          class="nav-link text-white text-xl font-medium py-3 border-b border-white/20">Faculty</a>
+      <a href="#webinar"          class="nav-link text-white text-xl font-medium py-3 border-b border-white/20">Webinar</a>
+      <a href="https://www.seattlemaxicourse.com/register.html"
+         target="_blank" rel="noopener"
+         class="btn-cta mt-6 bg-accent text-white text-center px-6 py-4 rounded-full text-lg font-semibold"
+         aria-label="Register for the AAID MaxiCourse Seattle">
+        Register Today!
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================
+     SECTION A — HERO
+============================================================ -->
+<section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden" aria-label="Hero section">
+
+  <!-- Background video -->
+  <video autoplay muted loop playsinline
+         class="absolute inset-0 w-full h-full object-cover"
+         aria-label="AAID MaxiCourse Seattle hero video"
+         poster="https://www.seattlemaxicourse.com/images/videos/hero-seattle-maxicourse-opening.jpg">
+    <source src="https://www.seattlemaxicourse.com/images/videos/hero-seattle-maxicourse-opening.mp4" type="video/mp4" />
+  </video>
+
+  <!-- Overlay -->
+  <div class="hero-overlay absolute inset-0"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-24 pb-16">
+    <p class="reveal text-accent-light uppercase tracking-widest text-xs sm:text-sm font-semibold mb-4">
+      The Premier Dental Implant Training Program in the Pacific Northwest
+    </p>
+    <h1 class="reveal delay-100 text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+      Independently plan and treat<br class="hidden sm:block" />
+      implant cases with confidence.
+    </h1>
+    <p class="reveal delay-200 text-blue-100 text-lg sm:text-xl md:text-2xl font-light mb-10 max-w-2xl mx-auto">
+      Build a safe, profitable implant pillar in your GP practice — without disrupting your schedule.
+    </p>
+    <div class="reveal delay-300 flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a href="https://www.seattlemaxicourse.com/register.html"
+         target="_blank" rel="noopener"
+         class="btn-cta bg-accent text-white px-8 py-4 rounded-full text-lg font-semibold min-h-[52px] flex items-center justify-center w-full sm:w-auto"
+         aria-label="Register today for the AAID MaxiCourse Seattle">
+        Register Today!
+      </a>
+      <a href="#webinar"
+         class="btn-cta border-2 border-white text-white px-8 py-4 rounded-full text-lg font-medium min-h-[52px] flex items-center justify-center w-full sm:w-auto hover:bg-white hover:text-primary transition-colors duration-200"
+         aria-label="Sign up for the webinar — watch a preview of Module 2">
+        Webinar Sign Up
+        <span class="ml-2 text-sm font-normal opacity-80">(Watch a preview of Module 2)</span>
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="reveal delay-500 mt-16 flex justify-center">
+      <a href="#problem" aria-label="Scroll down to learn more" class="text-white/60 hover:text-white transition-colors duration-200 animate-bounce">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION B — THE PROBLEM
+============================================================ -->
+<section id="problem" class="py-20 lg:py-28 bg-white" aria-label="The problem section">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section header -->
+    <div class="text-center mb-16 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">The Reality</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-dark leading-tight mb-4">
+        You already know implants are the future.<br class="hidden md:block" />
+        So what's holding you back?
+      </h2>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <!-- Pain point cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+
+      <!-- Card 1 — External -->
+      <div class="pain-card reveal delay-100 border border-gray-200 rounded-2xl p-8 bg-white cursor-default">
+        <div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mb-6">
+          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-3">The Risk Is Real</h3>
+        <p class="text-muted leading-relaxed">
+          Implants are lucrative — but placing them without comprehensive training puts you at risk for liability, complications, and unhappy patients. The stakes are too high to learn on the fly.
+        </p>
+      </div>
+
+      <!-- Card 2 — Internal -->
+      <div class="pain-card reveal delay-200 border border-gray-200 rounded-2xl p-8 bg-white cursor-default">
+        <div class="w-14 h-14 rounded-full bg-teal/10 flex items-center justify-center mb-6">
+          <svg class="w-7 h-7 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-3">Time &amp; Money Feel Overwhelming</h3>
+        <p class="text-muted leading-relaxed">
+          You're already running a full practice. Committing to a 10-month program feels daunting — both financially and logistically. The investment is real, and so is the fear of disruption.
+        </p>
+      </div>
+
+      <!-- Card 3 — Philosophical -->
+      <div class="pain-card reveal delay-300 border border-gray-200 rounded-2xl p-8 bg-white cursor-default">
+        <div class="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center mb-6">
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-3">"I Should Already Know This."</h3>
+        <p class="text-muted leading-relaxed">
+          Implants have moved from "nice elective" to standard-of-care adjacent. When you're outsourcing every implant case, it can feel like a gap in your training — and in your identity as a complete provider.
+        </p>
+      </div>
+    </div>
+
+    <!-- Bridge copy -->
+    <div class="reveal mt-12 max-w-3xl mx-auto text-center">
+      <p class="text-lg text-muted leading-relaxed">
+        You know implants are a big investment — yet they've become essential to truly modern, comprehensive dentistry. A serious implant program isn't just about adding a new procedure; it's about safely closing that gap so your skills, income, and identity as a complete provider finally line up.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION C — THE GUIDE (WHY US)
+============================================================ -->
+<section id="program-overview" class="py-20 lg:py-28 bg-gray-50" aria-label="Why choose us section">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section header -->
+    <div class="text-center mb-16 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">Why Choose Us</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-dark leading-tight mb-6 max-w-4xl mx-auto">
+        The Pacific Northwest's only premier implant training program for dentists who are done letting implants be the missing piece.
+      </h2>
+      <p class="text-lg text-muted max-w-2xl mx-auto leading-relaxed">
+        We know what it's like to juggle a full schedule, yet still feel the pressure to grow into the kind of implant provider your patients need you to be.
+      </p>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <!-- Proof point counters -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+
+      <div class="proof-card reveal delay-100 bg-white rounded-2xl p-8 text-center shadow-sm border border-gray-100 cursor-default">
+        <div class="text-5xl lg:text-6xl font-bold text-primary counter-num mb-2" data-target="15000" data-suffix="+">0</div>
+        <div class="w-10 h-1 bg-primary/30 mx-auto mb-4 rounded"></div>
+        <h3 class="text-lg font-bold text-dark mb-2">Dentists Trained Worldwide</h3>
+        <p class="text-muted text-sm leading-relaxed">Over 15,000 dentists worldwide have advanced their implant skills through AAID's education pathway — one of the most trusted implant training organizations in the U.S.</p>
+      </div>
+
+      <div class="proof-card reveal delay-200 bg-white rounded-2xl p-8 text-center shadow-sm border border-gray-100 cursor-default">
+        <div class="text-5xl lg:text-6xl font-bold text-primary counter-num mb-2" data-target="10" data-suffix="">0</div>
+        <div class="w-10 h-1 bg-primary/30 mx-auto mb-4 rounded"></div>
+        <h3 class="text-lg font-bold text-dark mb-2">World-Class Faculty</h3>
+        <p class="text-muted text-sm leading-relaxed">You're learning from first-class practitioners who place and restore implants every day — from single units to complex full-arch cases — so the protocols you take home are tested in real practices.</p>
+      </div>
+
+      <div class="proof-card reveal delay-300 bg-white rounded-2xl p-8 text-center shadow-sm border border-gray-100 cursor-default">
+        <div class="text-5xl lg:text-6xl font-bold text-primary counter-num mb-2" data-target="300" data-suffix="+">0</div>
+        <div class="w-10 h-1 bg-primary/30 mx-auto mb-4 rounded"></div>
+        <h3 class="text-lg font-bold text-dark mb-2">Hours of CE Credits</h3>
+        <p class="text-muted text-sm leading-relaxed">You're joining a community of confident, talented, and established implant clinicians across the region — peers to learn from, lean on, and grow with long after the course ends.</p>
+      </div>
+    </div>
+
+    <!-- Faculty grid -->
+    <div id="faculty" class="reveal">
+      <h3 class="text-2xl sm:text-3xl font-bold text-dark text-center mb-10">Meet Our Course Faculty</h3>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-6">
+
+      <a href="https://www.seattlemaxicourse.com/dr-senan-najar.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-100 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-senan-najar.jpg"
+             alt="Dr. Senan Raad Najar, Program Director"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-primary font-semibold uppercase tracking-wide mb-1">Program Director</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Senan Raad Najar</p>
+        <p class="text-xs text-muted mt-1">DDS, MSD, MSc, FAAID, DABOI/ID</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-james-rutkowski.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-150 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-james-rutkowski.jpg"
+             alt="Dr. James Rutkowski, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. James Rutkowski</p>
+        <p class="text-xs text-muted mt-1">DMD, PhD, FAGD, FAAID, DABOI</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-mike-tran.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-200 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-mike-tran.jpg"
+             alt="Dr. Mike Tran, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Mike Tran</p>
+        <p class="text-xs text-muted mt-1">DDS, FAGD, FICOI</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-richard-miron.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-300 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-richard-miron.jpg"
+             alt="Dr. Richard Miron, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Richard Miron</p>
+        <p class="text-xs text-muted mt-1">DDS</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-fadi-hasan.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-400 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-fadi-hasan.jpg"
+             alt="Dr. Fadi Hasan, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Fadi Hasan</p>
+        <p class="text-xs text-muted mt-1">DDS, MSD, DABP</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-ola-al-hatem.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-100 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-ola-al-hatem.jpg"
+             alt="Dr. Ola Al Hatem, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Ola Al Hatem</p>
+        <p class="text-xs text-muted mt-1">DDS, MSD</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-michael-scherer.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-200 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-michael-scherer.jpg"
+             alt="Dr. Michael Scherer, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Michael Scherer</p>
+        <p class="text-xs text-muted mt-1">DMD, MS, FACP, DABOI/ID</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-ramsey-amin.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-300 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-ramsey-amin.jpg"
+             alt="Dr. Ramsey Amin, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Ramsey Amin</p>
+        <p class="text-xs text-muted mt-1">DDS, FICOI, FAAID, DABOI/ID</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-hardeek-patel.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-400 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-hardeek-patel.jpg"
+             alt="Dr. Hardeek Patel, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Hardeek Patel</p>
+        <p class="text-xs text-muted mt-1">DDS, FAAID, DABOI/ID, FAGD</p>
+      </a>
+
+      <a href="https://www.seattlemaxicourse.com/dr-shankar-iyer.html" target="_blank" rel="noopener"
+         class="faculty-card reveal delay-500 bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 text-center p-4 block">
+        <img src="https://www.seattlemaxicourse.com/images/dr-shankar-iyer.jpg"
+             alt="Dr. Shankar Iyer, Guest Speaker"
+             class="w-20 h-20 rounded-full object-cover mx-auto mb-3" loading="lazy" />
+        <p class="text-xs text-teal font-semibold uppercase tracking-wide mb-1">Guest Speaker</p>
+        <p class="text-sm font-bold text-dark leading-tight">Dr. Shankar Iyer</p>
+        <p class="text-xs text-muted mt-1">DDS, FICOI, FAAID, DABOI/ID</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FACILITATOR QUOTE
+============================================================ -->
+<section class="py-16 lg:py-20 bg-primary" aria-label="Head Facilitator quote">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="reveal">
+      <svg class="w-12 h-12 text-white/30 mx-auto mb-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+      </svg>
+      <blockquote class="text-white text-xl sm:text-2xl lg:text-3xl font-light leading-relaxed italic mb-8">
+        "We don't just teach you how to place an implant; we teach you how to diagnose, plan, and manage the entire scope of implant treatment."
+      </blockquote>
+      <div class="flex flex-col items-center gap-3">
+        <img src="https://www.seattlemaxicourse.com/images/dr-senan-najar.jpg"
+             alt="Dr. Senan Najar, Head Facilitator"
+             class="w-16 h-16 rounded-full object-cover border-2 border-white/40" loading="lazy" />
+        <div>
+          <p class="text-white font-bold text-lg">Dr. Senan Najar</p>
+          <p class="text-blue-200 text-sm">DDS, MSD, MSc, FAAID, DABOI/ID</p>
+          <p class="text-blue-300 text-xs mt-1">Diplomate of the American Board of Implantology &amp; Fellow of the American Academy of Implant Dentistry</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION D — THE PLAN (HOW IT WORKS)
+============================================================ -->
+<section id="curriculum" class="py-20 lg:py-28 bg-white" aria-label="How the program works">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-16 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">The Plan</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-dark leading-tight mb-4 max-w-4xl mx-auto">
+        Here's how you go from interested to confidently placing implants in three clear steps.
+      </h2>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <!-- Steps -->
+    <div class="relative">
+      <!-- Connecting line (desktop only) -->
+      <div class="hidden lg:block absolute top-16 left-1/6 right-1/6 h-0.5 bg-gradient-to-r from-primary via-teal to-accent opacity-30" style="left:16.66%;right:16.66%;top:4rem;"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
+
+        <!-- Step 1 -->
+        <div class="step-card reveal delay-100 bg-gray-50 rounded-2xl p-8 border border-gray-100 relative">
+          <div class="w-14 h-14 rounded-full bg-primary flex items-center justify-center text-white text-2xl font-bold mb-6 shadow-md">1</div>
+          <h3 class="text-xl font-bold text-dark mb-3">Apply &amp; Reserve Your Seat</h3>
+          <p class="text-muted leading-relaxed">
+            Fill out a short application, pick your start date, and lock in your spot in the Pacific Northwest's only premier AAID implant training program. An advisor will walk you through tuition, schedule, and CE details — no surprises.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card reveal delay-200 bg-gray-50 rounded-2xl p-8 border border-gray-100 relative">
+          <div class="w-14 h-14 rounded-full bg-teal flex items-center justify-center text-white text-2xl font-bold mb-6 shadow-md">2</div>
+          <h3 class="text-xl font-bold text-dark mb-3">Train One Weekend at a Time</h3>
+          <p class="text-muted leading-relaxed">
+            Attend structured, weekend-based sessions with lectures, hands-on labs, and live or cadaver surgical training — learning from faculty who place and restore everything from single implants to full arches. Keep your practice running during the week.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card reveal delay-300 bg-gray-50 rounded-2xl p-8 border border-gray-100 relative">
+          <div class="w-14 h-14 rounded-full bg-accent flex items-center justify-center text-white text-2xl font-bold mb-6 shadow-md">3</div>
+          <h3 class="text-xl font-bold text-dark mb-3">Bring Implants to Your Practice</h3>
+          <p class="text-muted leading-relaxed">
+            As you progress, start planning and treating appropriate implant cases in your own practice with support from the AAID community and faculty. Finish with 300+ hours of CE toward AAID credentials and a clear path to grow implant production safely.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Program details -->
+    <div class="reveal mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+      <div class="bg-primary/5 rounded-xl p-5 border border-primary/10">
+        <div class="text-2xl font-bold text-primary mb-1">8</div>
+        <div class="text-sm text-muted">Modules</div>
+      </div>
+      <div class="bg-primary/5 rounded-xl p-5 border border-primary/10">
+        <div class="text-2xl font-bold text-primary mb-1">10</div>
+        <div class="text-sm text-muted">Months</div>
+      </div>
+      <div class="bg-primary/5 rounded-xl p-5 border border-primary/10">
+        <div class="text-2xl font-bold text-primary mb-1">300+</div>
+        <div class="text-sm text-muted">CE Hours</div>
+      </div>
+      <div class="bg-primary/5 rounded-xl p-5 border border-primary/10">
+        <div class="text-2xl font-bold text-primary mb-1">Sep–May</div>
+        <div class="text-sm text-muted">Schedule</div>
+      </div>
+    </div>
+
+    <div class="reveal mt-10 text-center">
+      <a href="https://www.seattlemaxicourse.com/register.html"
+         target="_blank" rel="noopener"
+         class="btn-cta inline-flex items-center bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold min-h-[52px]"
+         aria-label="Apply and reserve your seat in the AAID MaxiCourse Seattle">
+        Apply &amp; Reserve Your Seat
+        <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION E — MID-PAGE CTA (PRICING)
+============================================================ -->
+<section id="tuition" class="py-20 lg:py-28 bg-gradient-to-br from-primary-dark via-primary to-teal-dark" aria-label="Tuition and pricing">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 reveal">
+      <p class="text-blue-200 uppercase tracking-widest text-xs font-semibold mb-3">Investment</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
+        Invest in Your Future.<br class="hidden sm:block" /> Master Implant Dentistry.
+      </h2>
+      <p class="text-blue-100 text-lg max-w-xl mx-auto">
+        We offer tiered pricing to accommodate different stages of your professional career.
+      </p>
+      <div class="w-16 h-1 bg-white/40 mx-auto mt-6 rounded"></div>
+    </div>
+
+    <!-- Pricing cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-12">
+
+      <!-- Standard -->
+      <div class="price-card reveal delay-100 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 text-white">
+        <p class="text-blue-200 uppercase tracking-widest text-xs font-semibold mb-2">Standard Tuition</p>
+        <div class="text-5xl font-bold mb-1">$20,900</div>
+        <p class="text-blue-200 text-sm mb-6">Payment Plans Available</p>
+        <ul class="space-y-3 text-sm text-blue-100">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Deposit: $1,500 due at registration (Refundable)
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Balance payable in full before Module 1 or via monthly installments
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            300 CE Hours + AAID Membership included
+          </li>
+        </ul>
+      </div>
+
+      <!-- Early Bird — Featured -->
+      <div class="price-card reveal delay-200 bg-white rounded-2xl p-8 text-dark relative shadow-2xl border-2 border-accent">
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wide">Best Value</div>
+        <p class="text-accent uppercase tracking-widest text-xs font-semibold mb-2">Early Bird Registration</p>
+        <div class="text-5xl font-bold text-dark mb-1">$19,900</div>
+        <p class="text-muted text-sm mb-6">Save $1,000 — Register before August 1, 2026</p>
+        <ul class="space-y-3 text-sm text-muted">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Deposit: $1,500 due at registration (Refundable)
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Registration and deposit must be received by August 1, 2026
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Payment plans available
+          </li>
+        </ul>
+        <a href="https://www.seattlemaxicourse.com/register.html"
+           target="_blank" rel="noopener"
+           class="btn-cta mt-8 block bg-primary text-white text-center py-3.5 rounded-full font-semibold text-sm"
+           aria-label="Register today at the early bird rate">
+          Register Today
+        </a>
+      </div>
+
+      <!-- Recent Graduate -->
+      <div class="price-card reveal delay-300 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 text-white">
+        <p class="text-blue-200 uppercase tracking-widest text-xs font-semibold mb-2">Recent Graduate Rate</p>
+        <div class="text-5xl font-bold mb-1">$18,900</div>
+        <p class="text-blue-200 text-sm mb-6">Graduated 2023–2026 · Limited Seats</p>
+        <ul class="space-y-3 text-sm text-blue-100">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Special rate for dentists within 3 years of graduation
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Must provide diploma or license showing graduation date
+          </li>
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 text-teal mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Limited number of spots reserved per cohort
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="reveal text-center">
+      <a href="https://www.seattlemaxicourse.com/register.html"
+         target="_blank" rel="noopener"
+         class="btn-cta inline-flex items-center bg-accent text-white px-10 py-4 rounded-full text-lg font-semibold min-h-[52px]"
+         aria-label="Register today for the AAID MaxiCourse Seattle">
+        Register Today
+        <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+      <p class="text-blue-200 text-sm mt-4">Questions? Call us at <a href="tel:+13603890910" class="underline hover:text-white transition-colors">(360) 389-0910</a></p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION F — SOCIAL PROOF / RESULTS
+============================================================ -->
+<section id="social-proof" class="py-20 lg:py-28 bg-gray-50" aria-label="Social proof and testimonials">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-12 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">Hear From Our Community</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-dark leading-tight mb-4">
+        Hear from the New AAID Secretary,<br class="hidden sm:block" /> Dr. Jason Kim
+      </h2>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <!-- YouTube embed -->
+    <div class="reveal max-w-3xl mx-auto">
+      <div class="relative w-full rounded-2xl overflow-hidden shadow-2xl" style="padding-bottom: 56.25%;">
+        <iframe
+          class="absolute inset-0 w-full h-full"
+          src="https://www.youtube.com/embed/ieNGeeQ3TwQ"
+          title="Dr. Jason Kim — New AAID Secretary testimonial"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- AAID Logo -->
+    <div class="reveal mt-14 text-center">
+      <p class="text-muted text-sm uppercase tracking-widest mb-6">Accredited by</p>
+      <div class="flex justify-center">
+        <a href="https://www.aaid.com/" target="_blank" rel="noopener" aria-label="American Academy of Implant Dentistry">
+          <img src="https://www.seattlemaxicourse.com/images/logo@2x.png"
+               alt="AAID MaxiCourse Seattle — Accredited by the American Academy of Implant Dentistry"
+               class="h-14 w-auto grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100"
+               loading="lazy" />
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION G — THE STAKES (with parallax)
+============================================================ -->
+<section id="stakes"
+         class="relative py-20 lg:py-28 stakes-bg"
+         style="background-image: url('https://www.seattlemaxicourse.com/images/dental-implant-course.jpg');"
+         aria-label="The stakes — what happens if you act or don't">
+
+  <!-- Dark overlay for readability -->
+  <div class="absolute inset-0 bg-dark/75"></div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 reveal">
+      <p class="text-white/60 uppercase tracking-widest text-xs font-semibold mb-3">The Stakes</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
+        The choice you make today shapes<br class="hidden sm:block" /> your practice for years.
+      </h2>
+      <div class="w-16 h-1 bg-white/30 mx-auto mt-6 rounded"></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- Negative outcome -->
+      <div class="reveal delay-100 bg-slate-900/70 backdrop-blur-sm border border-slate-600/50 rounded-2xl p-8 lg:p-10">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white">If You Stay on the Sidelines</h3>
+        </div>
+        <p class="text-slate-300 leading-relaxed">
+          If you don't move forward with serious implant training, those cases don't disappear — they go to other providers, along with the production, relationships, and clinical confidence that come with them. Staying on the sidelines might feel safer in the short term, but over time it leaves your practice more dependent on low-margin dentistry and makes it harder to compete as implants become a normal part of comprehensive care.
+        </p>
+      </div>
+
+      <!-- Positive outcome -->
+      <div class="reveal delay-200 bg-primary/80 backdrop-blur-sm border border-blue-400/30 rounded-2xl p-8 lg:p-10">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-full bg-teal/30 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-white">When You Take Control</h3>
+        </div>
+        <p class="text-blue-100 leading-relaxed">
+          You're no longer watching implant cases walk out the door — you're planning and delivering them yourself, with the skills, credentials, and community to back you up. Your practice grows, your income rises, and your identity as a complete provider is finally whole.
+        </p>
+        <a href="https://www.seattlemaxicourse.com/register.html"
+           target="_blank" rel="noopener"
+           class="btn-cta mt-8 inline-flex items-center bg-white text-primary px-6 py-3 rounded-full font-semibold text-sm"
+           aria-label="Register today and take control of your implant career">
+          Take Control Today
+          <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION — WEBINAR SIGN UP (Preview Module 2)
+============================================================ -->
+<section id="webinar" class="py-20 lg:py-28 bg-white" aria-label="Webinar sign-up section">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <!-- Left: Content -->
+      <div class="reveal">
+        <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">Free Webinar</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-dark leading-tight mb-6">
+          Sign Up for the Webinar —<br class="hidden sm:block" /> Preview Module 2
+        </h2>
+        <p class="text-muted text-lg leading-relaxed mb-8">
+          Get an inside look at what you'll learn in <strong>Module 2: Anatomy, Pharmacology &amp; Medical Assessment</strong> — one of the most critical foundations of safe implant practice.
+        </p>
+
+        <!-- Module 2 content preview -->
+        <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 mb-8">
+          <h3 class="text-base font-bold text-dark mb-4 flex items-center gap-2">
+            <span class="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center flex-shrink-0">2</span>
+            Module 2 Curriculum Preview
+          </h3>
+          <ul class="space-y-2 text-sm text-muted">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Medical Evaluation Overview &amp; ASA Status Evaluation
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Medical Conditions, Medications &amp; Medical Clearance
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Pharmacology for Implant Dentistry: Anesthetics, Antibiotics, Pain Management
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Management of Medical Emergencies in the Dental Office
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Anatomical Considerations &amp; Radiographic Complications
+            </li>
+          </ul>
+          <p class="text-xs text-muted mt-4 italic">Date: Oct 16–18th &nbsp;|&nbsp; Location: To be updated</p>
+        </div>
+      </div>
+
+      <!-- Right: Sign-up form -->
+      <div class="reveal delay-200">
+        <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-sm">
+          <h3 class="text-xl font-bold text-dark mb-2">Reserve Your Free Spot</h3>
+          <p class="text-muted text-sm mb-6">Watch a live preview of Module 2 — no commitment required.</p>
+
+          <form id="webinar-form" novalidate class="space-y-4" aria-label="Webinar sign-up form">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="w-first-name" class="block text-sm font-medium text-dark mb-1">First Name <span class="text-red-500" aria-hidden="true">*</span></label>
+                <input type="text" id="w-first-name" name="first_name" required autocomplete="given-name"
+                       class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                       placeholder="Jane" aria-required="true" />
+              </div>
+              <div>
+                <label for="w-last-name" class="block text-sm font-medium text-dark mb-1">Last Name <span class="text-red-500" aria-hidden="true">*</span></label>
+                <input type="text" id="w-last-name" name="last_name" required autocomplete="family-name"
+                       class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                       placeholder="Smith" aria-required="true" />
+              </div>
+            </div>
+            <div>
+              <label for="w-email" class="block text-sm font-medium text-dark mb-1">Email Address <span class="text-red-500" aria-hidden="true">*</span></label>
+              <input type="email" id="w-email" name="email" required autocomplete="email"
+                     class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                     placeholder="jane@yourpractice.com" aria-required="true" />
+            </div>
+            <div>
+              <label for="w-phone" class="block text-sm font-medium text-dark mb-1">Phone Number <span class="text-red-500" aria-hidden="true">*</span></label>
+              <input type="tel" id="w-phone" name="phone" required autocomplete="tel"
+                     class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                     placeholder="(360) 555-0100" aria-required="true" />
+            </div>
+            <button type="submit"
+                    class="btn-cta w-full bg-primary text-white py-4 rounded-full font-semibold text-base min-h-[52px]"
+                    aria-label="Sign up for the free webinar">
+              Sign Up for the Free Webinar
+            </button>
+            <p class="text-xs text-muted text-center">By submitting, you consent to receive email messaging from Seattle MaxiCourse.</p>
+          </form>
+
+          <!-- Thank you state (hidden by default) -->
+          <div id="webinar-thanks" class="hidden text-center py-6">
+            <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-dark mb-2">You're registered!</h3>
+            <p class="text-muted text-sm">Check your inbox for webinar details. We look forward to seeing you there.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ROI CALCULATOR
+============================================================ -->
+<section id="roi-calculator" class="py-20 lg:py-28 bg-gray-50" aria-label="ROI Calculator">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-12 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">ROI Calculator</p>
+      <h2 class="text-3xl sm:text-4xl font-bold text-dark leading-tight mb-4">
+        What Could Implants Mean<br class="hidden sm:block" /> for Your Practice?
+      </h2>
+      <p class="text-muted text-lg max-w-xl mx-auto">
+        Fill in the fields below to estimate your potential annual implant production.
+      </p>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <div class="reveal bg-white rounded-2xl shadow-sm border border-gray-100 p-8 lg:p-12">
+
+      <div class="space-y-8">
+
+        <!-- Field 1 -->
+        <div>
+          <label for="roi-patients" class="block text-sm font-bold text-dark mb-1">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-white text-xs font-bold mr-2">1</span>
+            Size of Existing Patient Base
+          </label>
+          <p class="text-xs text-muted mb-2 ml-8">Total number of active patients in your practice</p>
+          <input type="number" id="roi-patients" min="0" step="1"
+                 class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-base focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[52px]"
+                 placeholder="e.g. 1500"
+                 aria-label="Size of existing patient base" />
+        </div>
+
+        <!-- Field 2 -->
+        <div>
+          <label for="roi-implant-pct" class="block text-sm font-bold text-dark mb-1">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-white text-xs font-bold mr-2">2</span>
+            % of Patient Base Who Could Use an Implant Within 12 Months
+          </label>
+          <p class="text-xs text-muted mb-2 ml-8">Example: 15% of your patients could benefit from an implant</p>
+          <div class="relative">
+            <input type="number" id="roi-implant-pct" min="0" max="100" step="0.1"
+                   class="w-full px-4 py-3 pr-10 rounded-xl border border-gray-200 text-dark text-base focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[52px]"
+                   placeholder="e.g. 15"
+                   aria-label="Percentage of patient base who could use an implant within 12 months" />
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 text-muted font-medium" aria-hidden="true">%</span>
+          </div>
+        </div>
+
+        <!-- Field 3 -->
+        <div>
+          <label for="roi-convert-pct" class="block text-sm font-bold text-dark mb-1">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-white text-xs font-bold mr-2">3</span>
+            % of Converting Those Patients
+          </label>
+          <p class="text-xs text-muted mb-2 ml-8">Default: 25% — the percentage you expect to accept treatment</p>
+          <div class="relative">
+            <input type="number" id="roi-convert-pct" min="0" max="100" step="0.1" value="25"
+                   class="w-full px-4 py-3 pr-10 rounded-xl border border-gray-200 text-dark text-base focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[52px]"
+                   placeholder="25"
+                   aria-label="Percentage of converting those patients" />
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 text-muted font-medium" aria-hidden="true">%</span>
+          </div>
+        </div>
+
+        <!-- Field 4 -->
+        <div>
+          <label for="roi-production" class="block text-sm font-bold text-dark mb-1">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-white text-xs font-bold mr-2">4</span>
+            Total Production per Average PPO Insurance Patient
+          </label>
+          <p class="text-xs text-muted mb-2 ml-8">Extraction + socket preservation + implant + abutment + crown</p>
+          <div class="relative">
+            <span class="absolute left-4 top-1/2 -translate-y-1/2 text-muted font-medium" aria-hidden="true">$</span>
+            <input type="number" id="roi-production" min="0" step="100"
+                   class="w-full pl-8 pr-4 py-3 rounded-xl border border-gray-200 text-dark text-base focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[52px]"
+                   placeholder="5,500"
+                   aria-label="Total production per average PPO insurance patient in dollars" />
+          </div>
+        </div>
+
+        <!-- Calculate button -->
+        <button id="roi-calculate-btn"
+                class="btn-cta w-full bg-primary text-white py-4 rounded-full font-semibold text-base min-h-[52px]"
+                aria-label="Calculate your potential implant production">
+          Calculate My Potential Production
+        </button>
+      </div>
+
+      <!-- Result -->
+      <div id="roi-result" class="hidden mt-8 bg-gradient-to-br from-primary to-teal-dark rounded-2xl p-8 text-center text-white">
+        <p class="text-blue-200 uppercase tracking-widest text-xs font-semibold mb-2">Your Estimated Annual Implant Production</p>
+        <div id="roi-result-value" class="text-5xl lg:text-6xl font-bold mb-3">$0</div>
+        <p class="text-blue-100 text-sm max-w-md mx-auto leading-relaxed">
+          This is the estimated annual production you could generate by adding implant dentistry to your practice — based on your existing patient base alone.
+        </p>
+        <div class="mt-6 pt-6 border-t border-white/20 text-xs text-blue-200">
+          <p>Formula: Patients × Implant % × Conversion % × Production per Case</p>
+        </div>
+        <a href="https://www.seattlemaxicourse.com/register.html"
+           target="_blank" rel="noopener"
+           class="btn-cta mt-6 inline-flex items-center bg-white text-primary px-8 py-3.5 rounded-full font-semibold text-sm"
+           aria-label="Register today to start earning this production">
+          Start Earning This — Register Today
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECTION H — FINAL CTA (AAID Credentialing)
+============================================================ -->
+<section id="credentialing" class="py-20 lg:py-28 bg-white" aria-label="AAID credentialing pathway">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-14 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">The Pathway to Success</p>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-dark leading-tight mb-6">
+        AAID Credentialing
+      </h2>
+      <p class="text-muted text-lg max-w-2xl mx-auto leading-relaxed">
+        The Seattle MaxiCourse® is your gateway to becoming a credentialed expert in implant dentistry.
+      </p>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+
+      <div class="reveal delay-100 bg-gray-50 rounded-2xl p-8 border border-gray-100">
+        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-3">Associate Fellow (AFAAID)</h3>
+        <p class="text-muted leading-relaxed">
+          Completion of this course fulfills the <strong>300-hour educational requirement</strong> to sit for the AAID Associate Fellow examination — one of the most respected credentials in implant dentistry.
+        </p>
+      </div>
+
+      <div class="reveal delay-200 bg-gray-50 rounded-2xl p-8 border border-gray-100">
+        <div class="w-12 h-12 rounded-full bg-teal/10 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-3">Exam Preparation Included</h3>
+        <p class="text-muted leading-relaxed">
+          We dedicate specific course time to reviewing for the <strong>Part 1 (Written)</strong> and <strong>Part 2 (Oral)</strong> examinations, giving our participants a distinct advantage when sitting for their AFAAID credential.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="reveal text-center">
+      <h3 class="text-2xl sm:text-3xl font-bold text-dark mb-4">Ready to Close the Gap?</h3>
+      <p class="text-muted text-lg mb-8 max-w-xl mx-auto">
+        Join the Pacific Northwest's premier implant training program and become the complete provider your patients need.
+      </p>
+      <a href="https://www.seattlemaxicourse.com/register.html"
+         target="_blank" rel="noopener"
+         class="btn-cta inline-flex items-center bg-primary text-white px-10 py-4 rounded-full text-lg font-semibold min-h-[52px]"
+         aria-label="Register today for the AAID MaxiCourse Seattle">
+        Register Today!
+        <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTACT FORM — Request Full Curriculum in PDF
+============================================================ -->
+<section id="contact" class="py-20 lg:py-28 bg-gray-50" aria-label="Request full curriculum PDF">
+  <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-10 reveal">
+      <p class="text-primary uppercase tracking-widest text-xs font-semibold mb-3">Get the Details</p>
+      <h2 class="text-3xl sm:text-4xl font-bold text-dark leading-tight mb-4">
+        Request Full Curriculum in PDF
+      </h2>
+      <p class="text-muted leading-relaxed">
+        Fill out the form below and we'll send the complete course curriculum directly to your inbox.
+      </p>
+      <div class="section-divider mx-auto mt-6"></div>
+    </div>
+
+    <div class="reveal bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+
+      <form id="curriculum-form" novalidate class="space-y-5" aria-label="Request full curriculum PDF form">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="c-first-name" class="block text-sm font-medium text-dark mb-1">First Name <span class="text-red-500" aria-hidden="true">*</span></label>
+            <input type="text" id="c-first-name" name="first_name" required autocomplete="given-name"
+                   class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                   placeholder="Jane" aria-required="true" />
+          </div>
+          <div>
+            <label for="c-last-name" class="block text-sm font-medium text-dark mb-1">Last Name <span class="text-red-500" aria-hidden="true">*</span></label>
+            <input type="text" id="c-last-name" name="last_name" required autocomplete="family-name"
+                   class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                   placeholder="Smith" aria-required="true" />
+          </div>
+        </div>
+        <div>
+          <label for="c-email" class="block text-sm font-medium text-dark mb-1">Email Address <span class="text-red-500" aria-hidden="true">*</span></label>
+          <input type="email" id="c-email" name="email" required autocomplete="email"
+                 class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-h-[48px]"
+                 placeholder="jane@yourpractice.com" aria-required="true" />
+        </div>
+        <div>
+          <label for="c-message" class="block text-sm font-medium text-dark mb-1">Message <span class="text-gray-400 font-normal">(Optional)</span></label>
+          <textarea id="c-message" name="message" rows="4"
+                    class="w-full px-4 py-3 rounded-xl border border-gray-200 text-dark text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"
+                    placeholder="Any questions or specific topics you'd like to know more about?"></textarea>
+        </div>
+        <button type="submit"
+                class="btn-cta w-full bg-primary text-white py-4 rounded-full font-semibold text-base min-h-[52px]"
+                aria-label="Submit request for full curriculum PDF">
+          Send Me the Curriculum
+        </button>
+        <p class="text-xs text-muted text-center">By submitting, you consent to receive email messaging from Seattle MaxiCourse.</p>
+      </form>
+
+      <!-- Thank you state -->
+      <div id="curriculum-thanks" class="hidden text-center py-8">
+        <div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+          <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-2">Thank You!</h3>
+        <p class="text-muted">We've received your request. Check your inbox shortly for the full curriculum PDF.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="bg-dark text-white pt-14 pb-8" role="contentinfo" aria-label="Site footer">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+
+      <!-- Logo & tagline -->
+      <div>
+        <a href="#hero" aria-label="AAID MaxiCourse Seattle — back to top">
+          <img src="https://www.seattlemaxicourse.com/images/logo@2x.png"
+               alt="AAID MaxiCourse Seattle"
+               class="h-12 w-auto mb-4 brightness-0 invert"
+               loading="lazy" />
+        </a>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          The Premier Dental Implant Training Program in the Pacific Northwest. 300-hour AAID curriculum for general dentists ready to master implant dentistry.
+        </p>
+      </div>
+
+      <!-- Quick links -->
+      <div>
+        <h3 class="text-sm font-bold uppercase tracking-widest text-gray-300 mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#program-overview" class="text-gray-400 hover:text-white transition-colors duration-200">Program Overview</a></li>
+          <li><a href="#curriculum"       class="text-gray-400 hover:text-white transition-colors duration-200">Curriculum</a></li>
+          <li><a href="#faculty"          class="text-gray-400 hover:text-white transition-colors duration-200">Faculty</a></li>
+          <li><a href="#webinar"          class="text-gray-400 hover:text-white transition-colors duration-200">Webinar</a></li>
+          <li><a href="#tuition"          class="text-gray-400 hover:text-white transition-colors duration-200">Tuition</a></li>
+          <li>
+            <a href="https://www.seattlemaxicourse.com/register.html"
+               target="_blank" rel="noopener"
+               class="text-accent-light hover:text-white transition-colors duration-200 font-medium">
+              Register Today!
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-sm font-bold uppercase tracking-widest text-gray-300 mb-4">Contact Us</h3>
+        <ul class="space-y-3 text-sm">
+          <li>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=5866+S+194th+St%2C+Kent%2C+WA+98032"
+               target="_blank" rel="noopener"
+               class="flex items-start gap-3 text-gray-400 hover:text-white transition-colors duration-200"
+               aria-label="Get directions to AAID MaxiCourse Seattle">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              GET DIRECTIONS
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@seattlemaxicourse.com"
+               class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors duration-200"
+               aria-label="Email AAID MaxiCourse Seattle">
+              <svg class="w-4 h-4 flex-shrink-0 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              info@seattlemaxicourse.com
+            </a>
+          </li>
+          <li>
+            <a href="tel:+13603890910"
+               class="flex items-center gap-3 text-gray-400 hover:text-white transition-colors duration-200"
+               aria-label="Call AAID MaxiCourse Seattle">
+              <svg class="w-4 h-4 flex-shrink-0 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              CALL US (360) 389-0910
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-gray-700 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+      <p>&copy; 2026 The AAID Seattle MaxiCourse. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="https://www.seattlemaxicourse.com/privacy-policy.html"
+           target="_blank" rel="noopener"
+           class="hover:text-gray-300 transition-colors duration-200">Privacy Policy</a>
+        <a href="https://www.seattlemaxicourse.com/accessibility-statement.html"
+           target="_blank" rel="noopener"
+           class="hover:text-gray-300 transition-colors duration-200">Accessibility Statement</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     JAVASCRIPT — All vanilla JS, no external libraries
+============================================================ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ─────────────────────────────────────────────
+     1. STICKY NAV — blur + shadow on scroll
+  ───────────────────────────────────────────── */
+  const nav = document.getElementById('main-nav');
+  function handleNavScroll() {
+    if (window.scrollY > 40) {
+      nav.classList.add('nav-scrolled');
+    } else {
+      nav.classList.remove('nav-scrolled');
+    }
+  }
+  window.addEventListener('scroll', handleNavScroll, { passive: true });
+  handleNavScroll();
+
+
+  /* ─────────────────────────────────────────────
+     2. HAMBURGER MENU — mobile drawer
+  ───────────────────────────────────────────── */
+  const hamburgerBtn   = document.getElementById('hamburger-btn');
+  const mobileDrawer   = document.getElementById('mobile-drawer');
+  const hamburgerIcon  = document.getElementById('hamburger-icon');
+  const closeIcon      = document.getElementById('close-icon');
+
+  function openDrawer() {
+    mobileDrawer.classList.add('open');
+    hamburgerBtn.setAttribute('aria-expanded', 'true');
+    hamburgerIcon.classList.add('hidden');
+    closeIcon.classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeDrawer() {
+    mobileDrawer.classList.remove('open');
+    hamburgerBtn.setAttribute('aria-expanded', 'false');
+    hamburgerIcon.classList.remove('hidden');
+    closeIcon.classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+
+  hamburgerBtn.addEventListener('click', function () {
+    if (mobileDrawer.classList.contains('open')) {
+      closeDrawer();
+    } else {
+      openDrawer();
+    }
+  });
+
+  // Close drawer when any link inside it is clicked
+  mobileDrawer.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', closeDrawer);
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) {
+      closeDrawer();
+      hamburgerBtn.focus();
+    }
+  });
+
+
+  /* ─────────────────────────────────────────────
+     3. SCROLL ANIMATIONS — Intersection Observer
+  ───────────────────────────────────────────── */
+  const revealEls = document.querySelectorAll('.reveal');
+
+  const revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  revealEls.forEach(function (el) {
+    revealObserver.observe(el);
+  });
+
+
+  /* ─────────────────────────────────────────────
+     4. ANIMATED COUNTERS — count up on scroll-in
+  ───────────────────────────────────────────── */
+  const counters = document.querySelectorAll('.counter-num');
+
+  function animateCounter(el) {
+    const target = parseInt(el.getAttribute('data-target'), 10);
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = 1800;
+    const startTime = performance.now();
+
+    function easeOutQuart(t) {
+      return 1 - Math.pow(1 - t, 4);
+    }
+
+    function step(currentTime) {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = easeOutQuart(progress);
+      const current = Math.round(eased * target);
+
+      // Format with commas
+      el.textContent = current.toLocaleString() + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = target.toLocaleString() + suffix;
+      }
+    }
+
+    requestAnimationFrame(step);
+  }
+
+  const counterObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  counters.forEach(function (counter) {
+    counterObserver.observe(counter);
+  });
+
+
+  /* ─────────────────────────────────────────────
+     5. ROI CALCULATOR
+  ───────────────────────────────────────────── */
+  const roiBtn        = document.getElementById('roi-calculate-btn');
+  const roiResult     = document.getElementById('roi-result');
+  const roiResultVal  = document.getElementById('roi-result-value');
+
+  roiBtn.addEventListener('click', function () {
+    const patients    = parseFloat(document.getElementById('roi-patients').value)    || 0;
+    const implantPct  = parseFloat(document.getElementById('roi-implant-pct').value) || 0;
+    const convertPct  = parseFloat(document.getElementById('roi-convert-pct').value) || 0;
+    const production  = parseFloat(document.getElementById('roi-production').value)  || 0;
+
+    const result = patients * (implantPct / 100) * (convertPct / 100) * production;
+
+    roiResultVal.textContent = '$' + Math.round(result).toLocaleString();
+
+    roiResult.classList.remove('hidden');
+
+    // Pulse animation
+    roiResultVal.classList.remove('roi-pulse');
+    void roiResultVal.offsetWidth; // reflow
+    roiResultVal.classList.add('roi-pulse');
+
+    // Smooth scroll to result
+    setTimeout(function () {
+      roiResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 100);
+  });
+
+  // Allow Enter key on any ROI input to trigger calculation
+  document.querySelectorAll('#roi-patients, #roi-implant-pct, #roi-convert-pct, #roi-production').forEach(function (input) {
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') roiBtn.click();
+    });
+  });
+
+
+  /* ─────────────────────────────────────────────
+     6. WEBINAR FORM — thank you confirmation
+  ───────────────────────────────────────────── */
+  const webinarForm   = document.getElementById('webinar-form');
+  const webinarThanks = document.getElementById('webinar-thanks');
+
+  webinarForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Basic validation
+    const fields = webinarForm.querySelectorAll('[required]');
+    let valid = true;
+    fields.forEach(function (field) {
+      field.classList.remove('border-red-400', 'ring-red-300');
+      if (!field.value.trim()) {
+        field.classList.add('border-red-400');
+        valid = false;
+      }
+    });
+
+    if (!valid) return;
+
+    webinarForm.classList.add('hidden');
+    webinarThanks.classList.remove('hidden');
+    webinarThanks.focus();
+  });
+
+
+  /* ─────────────────────────────────────────────
+     7. CURRICULUM FORM — thank you confirmation
+  ───────────────────────────────────────────── */
+  const curriculumForm   = document.getElementById('curriculum-form');
+  const curriculumThanks = document.getElementById('curriculum-thanks');
+
+  curriculumForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const fields = curriculumForm.querySelectorAll('[required]');
+    let valid = true;
+    fields.forEach(function (field) {
+      field.classList.remove('border-red-400');
+      if (!field.value.trim()) {
+        field.classList.add('border-red-400');
+        valid = false;
+      }
+    });
+
+    if (!valid) return;
+
+    curriculumForm.classList.add('hidden');
+    curriculumThanks.classList.remove('hidden');
+    curriculumThanks.focus();
+  });
+
+
+  /* ─────────────────────────────────────────────
+     8. SMOOTH SCROLL for anchor links (polyfill)
+  ───────────────────────────────────────────── */
+  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function (e) {
+      const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        const navHeight = nav.offsetHeight;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - navHeight - 8;
+        window.scrollTo({ top: targetTop, behavior: 'smooth' });
+      }
+    });
+  });
+
+
+  /* ─────────────────────────────────────────────
+     9. PARALLAX — Stakes section background
+  ───────────────────────────────────────────── */
+  const stakesBg = document.getElementById('stakes');
+  if (stakesBg && window.matchMedia('(min-width: 768px)').matches) {
+    // background-attachment: fixed handles parallax via CSS
+    // Additional JS parallax for browsers that don't support fixed on mobile
+    function updateParallax() {
+      const rect = stakesBg.getBoundingClientRect();
+      const scrolled = window.scrollY;
+      const rate = 0.3;
+      const offset = (scrolled - stakesBg.offsetTop) * rate;
+      stakesBg.style.backgroundPositionY = `calc(50% + ${offset}px)`;
+    }
+    window.addEventListener('scroll', updateParallax, { passive: true });
+  }
+
+
+  /* ─────────────────────────────────────────────
+     10. HERO VIDEO — ensure autoplay on mobile
+  ───────────────────────────────────────────── */
+  const heroVideo = document.querySelector('#hero video');
+  if (heroVideo) {
+    heroVideo.play().catch(function () {
+      // Autoplay blocked — show poster image gracefully (already set)
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>
