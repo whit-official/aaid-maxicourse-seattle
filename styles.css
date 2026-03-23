@@ -1,0 +1,299 @@
+/*
+ * ============================================================
+ *  AAID MaxiCourse Seattle — Custom Stylesheet
+ *  Version: 1.0
+ *  Description: All custom styles for the MaxiCourse marketing
+ *               landing page. Designed to complement Tailwind CSS
+ *               (loaded via CDN) and the Adobe Typekit font kit
+ *               https://use.typekit.net/cwt1irz.css
+ * ============================================================
+ */
+
+/* ─────────────────────────────────────────────
+   BRAND COLOR REFERENCE (for Elementor / WP)
+   Primary Blue:   #0a5190
+   Primary Dark:   #083d6e
+   Accent Purple:  #7b2c6a
+   Accent Light:   #9b3d88
+   Teal:           #007297
+   Teal Dark:      #005a78
+   Dark:           #222222
+   Muted:          #54514a
+───────────────────────────────────────────── */
+
+/* ─────────────────────────────────────────────
+   1. TYPOGRAPHY
+───────────────────────────────────────────── */
+body {
+  font-family: 'Gotham', 'Helvetica Neue', Arial, sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'itc-avant-garde-gothic-pro', 'Gotham', 'Helvetica Neue', Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ─────────────────────────────────────────────
+   2. FOCUS VISIBLE (Accessibility)
+───────────────────────────────────────────── */
+:focus-visible {
+  outline: 3px solid #0a5190;
+  outline-offset: 3px;
+}
+
+
+/* ─────────────────────────────────────────────
+   3. SCROLL REVEAL ANIMATIONS
+───────────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delay helpers */
+.delay-100 { transition-delay: 0.1s; }
+.delay-150 { transition-delay: 0.15s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+.delay-400 { transition-delay: 0.4s; }
+.delay-500 { transition-delay: 0.5s; }
+
+
+/* ─────────────────────────────────────────────
+   4. NAVIGATION
+───────────────────────────────────────────── */
+/* Sticky nav — blur + shadow on scroll */
+.nav-scrolled {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(10, 81, 144, 0.92) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+}
+
+/* Nav link hover */
+.nav-link {
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #a8d0f0 !important;
+}
+
+/* Mobile hamburger drawer */
+#mobile-drawer {
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+#mobile-drawer.open {
+  transform: translateX(0);
+}
+
+
+/* ─────────────────────────────────────────────
+   5. HERO SECTION
+───────────────────────────────────────────── */
+.hero-overlay {
+  background: linear-gradient(135deg, rgba(10, 81, 144, 0.82) 0%, rgba(7, 30, 55, 0.70) 100%);
+}
+
+
+/* ─────────────────────────────────────────────
+   6. SECTION DIVIDER
+───────────────────────────────────────────── */
+.section-divider {
+  width: 64px;
+  height: 4px;
+  background: linear-gradient(90deg, #0a5190, #007297);
+  border-radius: 2px;
+}
+
+
+/* ─────────────────────────────────────────────
+   7. CARD HOVER EFFECTS
+───────────────────────────────────────────── */
+
+/* Pain / Problem cards */
+.pain-card {
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out, border-color 0.25s ease-in-out;
+}
+
+.pain-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(10, 81, 144, 0.18);
+  border-color: #0a5190 !important;
+}
+
+/* Step / Plan cards */
+.step-card {
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 114, 151, 0.2);
+}
+
+/* Social proof cards */
+.proof-card {
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.proof-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(10, 81, 144, 0.15);
+}
+
+/* Faculty cards */
+.faculty-card {
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.faculty-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Testimonial cards */
+.testimonial-card {
+  transition: box-shadow 0.25s ease-in-out, border-color 0.25s ease-in-out;
+}
+
+.testimonial-card:hover {
+  box-shadow: 0 0 0 3px rgba(10, 81, 144, 0.35);
+  border-color: #0a5190;
+}
+
+/* Pricing cards */
+.price-card {
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.price-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
+}
+
+
+/* ─────────────────────────────────────────────
+   8. CTA BUTTONS
+───────────────────────────────────────────── */
+.btn-cta {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.btn-cta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ─────────────────────────────────────────────
+   9. PARALLAX — STAKES SECTION
+───────────────────────────────────────────── */
+.stakes-bg {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Disable fixed attachment on touch devices (iOS bug) */
+@media (max-width: 767px) {
+  .stakes-bg {
+    background-attachment: scroll;
+  }
+}
+
+
+/* ─────────────────────────────────────────────
+   10. CURRICULUM ACCORDION
+───────────────────────────────────────────── */
+.module-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-in-out;
+}
+
+.module-content.open {
+  max-height: 600px;
+}
+
+.module-toggle-icon {
+  transition: transform 0.3s ease-in-out;
+}
+
+.module-toggle-icon.open {
+  transform: rotate(180deg);
+}
+
+
+/* ─────────────────────────────────────────────
+   11. ROI CALCULATOR
+───────────────────────────────────────────── */
+.counter-num {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulse-result {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.04); }
+}
+
+.roi-pulse {
+  animation: pulse-result 0.5s ease-in-out;
+}
+
+
+/* ─────────────────────────────────────────────
+   12. ELEMENTOR OVERRIDES
+   Use these classes when embedding HTML via
+   Elementor's HTML widget or Custom CSS panel.
+───────────────────────────────────────────── */
+
+/* Prevent Elementor from adding extra margin to sections */
+.elementor-section.aaid-section {
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Ensure full-width sections bleed edge-to-edge */
+.elementor-section.aaid-full-width > .elementor-container {
+  max-width: 100% !important;
+}
+
+/* Override Elementor default link color inside custom HTML widgets */
+.elementor-widget-html a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Ensure video embeds are responsive inside Elementor columns */
+.elementor-widget-html .video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.elementor-widget-html .video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
